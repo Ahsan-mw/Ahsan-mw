@@ -20,7 +20,7 @@ My main area of interest is **Game Development**, with a focus on gameplay progr
 
 **Game Development & 3D**
 
-[![Game Development](https://skillicons.dev/icons?i=unity,cs,blender)](https://skillicons.dev)
+[![Game Development](https://skillicons.dev/icons?i=unity,cs,blender,threejs)](https://skillicons.dev)
 
 **Web Development**
 
